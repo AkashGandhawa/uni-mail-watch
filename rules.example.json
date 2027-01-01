@@ -1,0 +1,104 @@
+{
+  "URGENT": {
+    "sender_contains": [
+      "@dept.university.edu",
+      "exam",
+      "exam-office@"
+    ],
+    "subject_keywords": [
+      "exam",
+      "quiz",
+      "deadline",
+      "submission",
+      "rescheduled",
+      "viva",
+      "midterm",
+      "repeat",
+      "Due on",
+      "Rescheduling",
+      "Interim Evaluation",
+      "Examination",
+      "Exam"
+    ],
+    "body_keywords": [
+      "exam",
+      "quiz",
+      "deadline",
+      "submission",
+      "rescheduled",
+      "viva",
+      "midterm",
+      "repeat",
+      "due soon",
+      "revised examination timetable"
+    ],
+    "attachment_keywords": [
+      "timetable",
+      "repeat",
+      "viva",
+      "hall_allocation"
+    ],
+    "suppress_toast": false
+  },
+  "ACADEMIC": {
+    "sender_contains": [
+      "@university.edu",
+      "moodle@",
+      "via Moodle",
+      "online@"
+    ],
+    "subject_keywords": [
+      "lecture",
+      "course",
+      "assignment",
+      "tutorial",
+      "new content",
+      "content change",
+      "Announcement",
+      "Guidelines",
+      "Session",
+      "Home work",
+      "Lab sheet"
+    ],
+    "body_keywords": [
+      "lecture",
+      "course",
+      "assignment",
+      "tutorial"
+    ],
+    "attachment_keywords": [
+      "rubric",
+      "syllabus",
+      "assignment",
+      "lab_sheet"
+    ],
+    "suppress_toast": false
+  },
+  "CLUB": {
+    "sender_contains": [],
+    "subject_keywords": [
+      "club",
+      "society",
+      "event"
+    ],
+    "body_keywords": [],
+    "attachment_keywords": [],
+    "suppress_toast": false
+  },
+  "IGNORE": {
+    "sender_contains": [
+      "no-reply@",
+      "newsletter@",
+      "spamadmin@",
+      "m.learn.coursera.org"
+    ],
+    "subject_keywords": [
+      "daily digest",
+      "weekly roundup",
+      "MailCleaner quarantine report"
+    ],
+    "body_keywords": [],
+    "attachment_keywords": [],
+    "suppress_toast": true
+  }
+}

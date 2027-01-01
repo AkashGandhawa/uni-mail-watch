@@ -1,0 +1,41 @@
+# Secrets and local configuration (templates stay tracked)
+.env
+rules.json
+
+# Local runtime state
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+logs/
+digests/
+
+# Python and tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup secrets
+.env.bak
+
+# PyInstaller & Inno Setup outputs
+build/
+dist/
+*.spec.bak
+
+# Docs build output
+site/

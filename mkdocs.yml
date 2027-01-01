@@ -1,0 +1,15 @@
+﻿site_name: Uni Mail Watch
+site_description: Local-first, zero-LLM background email monitoring for Windows
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: teal
+    accent: teal
+
+nav:
+  - Home: index.md
+  - Setup: setup.md
+  - Rules: rules.md
+  - Development: development.md
